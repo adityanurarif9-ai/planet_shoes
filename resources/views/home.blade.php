@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Jelajahi sepatu, apparel, dan perlengkapan olahraga di Planet Shoes Purwokerto.">
   <title>Planet Shoes — Temukan langkahmu</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="{{ asset('styles.css') }}">
+  <script src="{{ asset('app.js') }}" defer></script>
 </head>
 <body id="beranda">
   <a class="skip" href="#produk">Lewati ke katalog</a>
